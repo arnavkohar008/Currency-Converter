@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+header, footer {
+    background-color: rgb(58, 137, 207);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background-color: white;
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid black;
+}
+
+nav a {
+    color: rgb(238, 11, 11);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+.page {
+    display: none;
+}
+
+.box {
+    width: 90%;
+    max-width: 500px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+h2 {
+    color: rgb(235, 76, 8);
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+button {
+    background-color: rgb(7, 179, 241);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.history-item {
+    background-color: #e9eef5;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid gray;
+}
+
+#status {
+    color: red;
+}
